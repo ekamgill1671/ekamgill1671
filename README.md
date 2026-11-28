@@ -1,16 +1,20 @@
-## Hi there 👋
+# hello, I'm Ekam!
 
-<!--
-**ekamgill1671/ekamgill1671** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently a high school student interested in **computer science, software development, and astrophysics**. I enjoy using programming to solve problems, explore scientific data, and build technical projects.
 
-Here are some ideas to get you started:
+### Currently Working On
+- An independent analysis of NASA Kepler telescope data to study the exoplanet Kepler-8b using Python.
+- Developing my programming skills through FIRST Robotics Competition.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+- Software Development
+- Astronomy & Astrophysics
+- Robotics and Engineering
+- Scientific Computing
+
+### Languages & Tools
+- **Languages:** Java, Python
+- **Tools:** Git, GitHub, Jupyter Notebook, NumPy, Matplotlib, Lightkurve
+
+### Featured Project
+- [Kepler-8b Transit Analysis](https://github.com/ekamgill1671/kepler-8b-transit-reproduction) — An independent project analyzing NASA Kepler data to identify and study the transit signals of an exoplanet.
